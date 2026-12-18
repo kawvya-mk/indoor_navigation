@@ -1,0 +1,135 @@
+{
+    "nodes": [
+        {
+            "id": "Entrance"
+        },
+        {
+            "id": "Faculty Room"
+        },
+        {
+            "id": "Dept of English"
+        },
+        {
+            "id": "Microprocessor Lab"
+        },
+        {
+            "id": "Staircase A"
+        },
+        {
+            "id": "Ladies Toilet"
+        },
+        {
+            "id": "Water Filter"
+        },
+        {
+            "id": "Gents Toilet"
+        },
+        {
+            "id": "Class LH01"
+        },
+        {
+            "id": "Staircase B"
+        },
+        {
+            "id": "Language Lab"
+        },
+        {
+            "id": "CSE Research Lab"
+        },
+        {
+            "id": "GD Room"
+        },
+        {
+            "id": "Class LH02"
+        },
+        {
+            "id": "Staircase C"
+        }
+    ],
+    "edges": [
+        {
+            "from": "Entrance",
+            "to": "Faculty Room",
+            "steps": 8,
+            "direction": "straight"
+        },
+        {
+            "from": "Faculty Room",
+            "to": "Dept of English",
+            "steps": 3,
+            "direction": "left"
+        },
+        {
+            "from": "Faculty Room",
+            "to": "Language Lab",
+            "steps": 5,
+            "direction": "right"
+        },
+        {
+            "from": "Dept of English",
+            "to": "Microprocessor Lab",
+            "steps": 2,
+            "direction": "straight"
+        },
+        {
+            "from": "Microprocessor Lab",
+            "to": "Staircase A",
+            "steps": null,
+            "direction": "opposite"
+        },
+        {
+            "from": "Microprocessor Lab",
+            "to": "Ladies Toilet",
+            "steps": 10,
+            "direction": "straight"
+        },
+        {
+            "from": "Ladies Toilet",
+            "to": "Water Filter",
+            "steps": 5,
+            "direction": "straight"
+        },
+        {
+            "from": "Water Filter",
+            "to": "Gents Toilet",
+            "steps": 5,
+            "direction": "straight"
+        },
+        {
+            "from": "Gents Toilet",
+            "to": "Class LH01",
+            "steps": 8,
+            "direction": "straight"
+        },
+        {
+            "from": "Class LH01",
+            "to": "Staircase B",
+            "steps": 7,
+            "direction": "straight"
+        },
+        {
+            "from": "Language Lab",
+            "to": "CSE Research Lab",
+            "steps": 5,
+            "direction": "straight"
+        },
+        {
+            "from": "CSE Research Lab",
+            "to": "GD Room",
+            "steps": 5,
+            "direction": "straight"
+        },
+        {
+            "from": "GD Room",
+            "to": "Class LH02",
+            "steps": 8,
+            "direction": "straight"
+        },
+        {
+            "from": "Class LH02",
+            "to": "Staircase C",
+            "steps": 5,
+            "direction": "straight"
+        }
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "start": "Dept of English",
+    "destination": "Language Lab",
+    "path": [
+        "Dept of English",
+        "Faculty Room",
+        "Language Lab"
+    ],
+    "total_steps": 8,
+    "instructions": [
+        "Go right for 3 steps. You will reach Faculty Room.",
+        "Go right for 5 steps. You will reach Language Lab."
+    ],
+    "current_instruction_index": 0
+}
